@@ -1,0 +1,23 @@
+<resources>
+    <style name="Base.Theme.MundoMusical" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+
+    <style name="Theme.MundoMusical" parent="Base.Theme.MundoMusical">
+        <item name="colorPrimary">@color/mi_azul_musical</item>
+        <item name="colorPrimaryVariant">@color/mi_azul_musical</item>
+        <item name="android:statusBarColor">@color/mi_azul_musical</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="colorSecondary">@color/mi_azul_musical</item>
+    </style>
+
+    <style name="Theme.MundoMusical.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="Theme.MundoMusical.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="RoundedSquare">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

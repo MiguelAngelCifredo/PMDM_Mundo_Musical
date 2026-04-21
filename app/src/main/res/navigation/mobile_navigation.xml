@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_generos">
+
+    <fragment
+        android:id="@+id/nav_generos"
+        android:name="dam.pmdm.mundomusical.GenerosFragment"
+        android:label="Géneros Musicales"
+        tools:layout="@layout/fragment_generos" />
+
+    <fragment
+        android:id="@+id/nav_playlists"
+        android:name="dam.pmdm.mundomusical.PlaylistsFragment"
+        android:label="Listas de Reproducción"
+        tools:layout="@layout/fragment_playlists" />
+
+    <fragment
+        android:id="@+id/nav_artistas"
+        android:name="dam.pmdm.mundomusical.ArtistasFragment"
+        android:label="Artistas Destacados"
+        tools:layout="@layout/fragment_artistas" />
+
+    <fragment
+        android:id="@+id/nav_mis_listas"
+        android:name="dam.pmdm.mundomusical.MisListasFragment"
+        android:label="Mis Listas"
+        tools:layout="@layout/fragment_mis_listas" />
+
+    <fragment
+        android:id="@+id/nav_favoritos"
+        android:name="dam.pmdm.mundomusical.FavoritosFragment"
+        android:label="Canciones Favoritas"
+        tools:layout="@layout/fragment_favoritos" />
+
+</navigation>

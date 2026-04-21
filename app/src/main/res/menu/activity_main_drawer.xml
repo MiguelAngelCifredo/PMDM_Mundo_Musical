@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Exploración Musical">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_generos"
+                    android:icon="@drawable/ic_music_note"
+                    android:title="Géneros Musicales" />
+                <item
+                    android:id="@+id/nav_playlists"
+                    android:icon="@drawable/ic_playlist"
+                    android:title="Listas de Reproducción" />
+                <item
+                    android:id="@+id/nav_artistas"
+                    android:icon="@drawable/ic_people"
+                    android:title="Artistas Destacados" />
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="Mis Preferencias Musicales">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_mis_listas"
+                    android:icon="@drawable/ic_library_music"
+                    android:title="Mis Listas" />
+                <item
+                    android:id="@+id/nav_favoritos"
+                    android:icon="@drawable/ic_favorite"
+                    android:title="Canciones Favoritas" />
+            </group>
+        </menu>
+    </item>
+
+    <group android:id="@+id/group_exit">
+        <item
+            android:id="@+id/nav_salir"
+            android:icon="@drawable/ic_exit"
+            android:title="Salir" />
+    </group>
+</menu>
